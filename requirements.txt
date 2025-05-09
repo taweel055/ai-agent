@@ -1,0 +1,37 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+pydantic>=2.0.0
+PyYAML>=6.0
+aiohttp>=3.8.5
+asyncio>=3.4.3
+
+# LLM providers
+langchain-openai>=0.0.2  # For OpenAI integration
+langchain-anthropic>=0.0.1  # For Anthropic integration
+ollama>=0.1.0  # For Ollama integration
+
+# Memory and embeddings
+chromadb>=0.4.18  # For ChromaDB vector store
+weaviate-client>=3.25.0  # For Weaviate vector store
+sentence-transformers>=2.2.2  # For HuggingFace embeddings
+
+# WhatsApp API
+requests>=2.31.0
+
+# Google Calendar API
+google-api-python-client>=2.108.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+
+# Whisper transcription
+openai>=1.3.0
+
+# Open Interpreter
+# No specific package required as we're using subprocess
+
+# Utilities
+python-dotenv>=1.0.0  # For loading environment variables
+tenacity>=8.2.3  # For retrying operations
+rich>=13.6.0  # For better console output
