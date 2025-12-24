@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <defs>
+    <linearGradient id="labelBg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a365d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2c5282;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Label Background -->
+  <rect x="10" y="10" width="180" height="260" rx="8" fill="url(#labelBg3)" stroke="#4299e1" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="10" y="10" width="180" height="50" rx="8" fill="#4299e1"/>
+  <rect x="10" y="50" width="180" height="10" fill="#4299e1"/>
+
+  <!-- Logo Area -->
+  <text x="100" y="40" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">WERNER SCIENCE</text>
+  <text x="100" y="55" font-family="Arial, sans-serif" font-size="8" fill="white" text-anchor="middle">CANADA</text>
+
+  <!-- Product Name -->
+  <text x="100" y="95" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="white" text-anchor="middle">GLP-3 RT</text>
+
+  <!-- Dosage -->
+  <rect x="50" y="105" width="100" height="30" rx="4" fill="#e53e3e"/>
+  <text x="100" y="125" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">10MG</text>
+
+  <!-- Description -->
+  <text x="100" y="160" font-family="Arial, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">Third Generation</text>
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="9" fill="#e2e8f0" text-anchor="middle">Weight Loss Research Peptide</text>
+
+  <!-- Info Box -->
+  <rect x="20" y="190" width="160" height="50" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="100" y="210" font-family="Arial, sans-serif" font-size="8" fill="#a0aec0" text-anchor="middle">Lab Tested - Third Party Verified</text>
+  <text x="100" y="225" font-family="Arial, sans-serif" font-size="8" fill="#a0aec0" text-anchor="middle">For Research Use Only</text>
+
+  <!-- Bottom -->
+  <text x="100" y="255" font-family="Arial, sans-serif" font-size="7" fill="#718096" text-anchor="middle">Store at 2-8C | Lyophilized Powder</text>
+</svg>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Werner Science Canada</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <span><i class="fas fa-shipping-fast"></i> Same-day dispatch if payment received by 12 PM EST</span>
+                <span><i class="fas fa-truck"></i> Free Basic Shipping Over $250 | Free Expedited Over $500</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo">
+                    <img src="../images/logo.png" alt="Werner Science Canada">
+                </a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="shop.html" class="active">Shop <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="shop.html">All Products</a></li>
+                                <li><a href="category-weight-loss.html">Weight Loss Peptides</a></li>
+                                <li><a href="category-injury-repair.html">Injury & Repair Peptides</a></li>
+                                <li><a href="category-hgh.html">Human Growth Hormone</a></li>
+                                <li><a href="category-cosmetic.html">Cosmetic Peptides</a></li>
+                                <li><a href="category-nootropic.html">Nootropic Peptides</a></li>
+                                <li><a href="category-sexual.html">Sexual Aid</a></li>
+                                <li><a href="category-accessories.html">Accessories</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="blends.html">Blends</a></li>
+                        <li><a href="supplies.html">Peptide Supplies</a></li>
+                        <li class="dropdown">
+                            <a href="about.html">About Us <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                                <li><a href="faq.html">FAQ</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="#" class="search-btn"><i class="fas fa-search"></i></a>
+                    <a href="account.html" class="account-btn"><i class="fas fa-user"></i></a>
+                    <a href="cart.html" class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Shop All Products</h1>
+            <p class="breadcrumb"><a href="../index.html">Home</a> / Shop</p>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <section class="shop-content">
+        <div class="container" style="display: grid; grid-template-columns: 280px 1fr; gap: 40px;">
+            <!-- Sidebar -->
+            <aside class="shop-sidebar">
+                <div class="filter-group">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="shop.html">All Products <span class="filter-count">54</span></a></li>
+                        <li><a href="category-weight-loss.html">Weight Loss Peptides <span class="filter-count">12</span></a></li>
+                        <li><a href="category-injury-repair.html">Injury & Repair <span class="filter-count">10</span></a></li>
+                        <li><a href="category-hgh.html">Human Growth Hormone <span class="filter-count">8</span></a></li>
+                        <li><a href="category-nootropic.html">Nootropic Peptides <span class="filter-count">9</span></a></li>
+                        <li><a href="category-cosmetic.html">Cosmetic Peptides <span class="filter-count">6</span></a></li>
+                        <li><a href="category-sexual.html">Sexual Aid <span class="filter-count">4</span></a></li>
+                        <li><a href="category-accessories.html">Accessories <span class="filter-count">5</span></a></li>
+                    </ul>
+                </div>
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <ul>
+                        <li><a href="#">Under $50 <span class="filter-count">15</span></a></li>
+                        <li><a href="#">$50 - $100 <span class="filter-count">22</span></a></li>
+                        <li><a href="#">$100 - $200 <span class="filter-count">12</span></a></li>
+                        <li><a href="#">Over $200 <span class="filter-count">5</span></a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Products -->
+            <div class="shop-products">
+                <div class="shop-toolbar">
+                    <span class="results-count">Showing 1-12 of 54 products</span>
+                    <select class="sort-select">
+                        <option>Default Sorting</option>
+                        <option>Sort by Price: Low to High</option>
+                        <option>Sort by Price: High to Low</option>
+                        <option>Sort by Newest</option>
+                        <option>Sort by Popularity</option>
+                    </select>
+                </div>
+
+                <div class="products-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/glp3-rt-10mg.png" alt="GLP 3 RT 10mg">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Weight Loss Peptides</span>
+                            <h3><a href="#">GLP 3 RT 10mg</a></h3>
+                            <p class="product-desc">Third Gen of Weight Loss Research Peptides</p>
+                            <div class="product-price">$170.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <span class="product-badge">New</span>
+                        <div class="product-image">
+                            <img src="../images/products/glp3-20mg.png" alt="GLP 3 RT 20MG">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Weight Loss Peptides</span>
+                            <h3><a href="#">GLP 3 RT 20MG</a></h3>
+                            <p class="product-desc">Third Gen Weight Loss Research Peptide</p>
+                            <div class="product-price">
+                                <span class="price-old">$300.00</span>
+                                <span class="price-sale">$280.00 CAD</span>
+                            </div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <span class="product-badge sale">Sale</span>
+                        <div class="product-image">
+                            <img src="../images/products/glp2-tz-10mg.png" alt="GLP 2 TZ 10MG">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Weight Loss Peptides</span>
+                            <h3><a href="#">GLP 2 TZ 10MG</a></h3>
+                            <p class="product-desc">Dual Action Weight Loss Research Peptide</p>
+                            <div class="product-price">
+                                <span class="price-old">$160.00</span>
+                                <span class="price-sale">$130.00 CAD</span>
+                            </div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/semaglutide-5mg.png" alt="Semaglutide 5mg">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Weight Loss Peptides</span>
+                            <h3><a href="#">Semaglutide 5mg</a></h3>
+                            <p class="product-desc">Weight Loss Research Peptide</p>
+                            <div class="product-price">$105.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/bpc-157-10mg.png" alt="BPC-157 10MG">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Injury & Repair Peptides</span>
+                            <h3><a href="#">BPC-157 10MG</a></h3>
+                            <p class="product-desc">The Body Protection Compound</p>
+                            <div class="product-price">$75.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/tb-500-10mg.png" alt="TB-500 10MG">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Injury & Repair Peptides</span>
+                            <h3><a href="#">TB-500 10MG</a></h3>
+                            <p class="product-desc">Beta-4 for Injury & Repair</p>
+                            <div class="product-price">$89.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/mots-c-10mg.png" alt="MOTS-C 10MG">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Nootropic Peptides</span>
+                            <h3><a href="#">MOTS-C 10MG</a></h3>
+                            <p class="product-desc">The Anti-Aging & Longevity Peptide</p>
+                            <div class="product-price">$45.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/ipamorelin-5mg.png" alt="Ipamorelin 5mg">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Human Growth Hormone</span>
+                            <h3><a href="#">Ipamorelin 5mg</a></h3>
+                            <p class="product-desc">The Muscle Growth + Longevity Peptide</p>
+                            <div class="product-price">$45.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/cjc-1295-no-dac.png" alt="CJC-1295 no DAC 5mg">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Human Growth Hormone</span>
+                            <h3><a href="#">CJC-1295 no DAC 5mg</a></h3>
+                            <p class="product-desc">Growth Hormone Releasing Hormone</p>
+                            <div class="product-price">$60.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/selank-5mg.png" alt="Selank 5mg">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Nootropic Peptides</span>
+                            <h3><a href="#">Selank 5mg</a></h3>
+                            <p class="product-desc">The Anti-Anxiety and Memory Boost Peptide</p>
+                            <div class="product-price">$35.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 11 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/pt-141-10mg.png" alt="PT-141 10MG">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sexual Aid</span>
+                            <h3><a href="#">PT-141 10MG</a></h3>
+                            <p class="product-desc">The Sex Drive & Motivation Peptide</p>
+                            <div class="product-price">$55.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 12 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="../images/products/ghk-cu-100mg.png" alt="GHK-Cu 100mg">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Cosmetic Peptides</span>
+                            <h3><a href="#">GHK-Cu 100mg</a></h3>
+                            <p class="product-desc">Copper Peptide for Skin & Hair</p>
+                            <div class="product-price">$100.00 CAD</div>
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <span class="current">1</span>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">4</a>
+                    <a href="#">5</a>
+                    <a href="#">6</a>
+                    <a href="#"><i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../images/logo.png" alt="Werner Science Canada" class="footer-logo">
+                    <p>Werner Science Canada provides premium research peptides with lab-tested quality and third-party verification.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="category-weight-loss.html">Weight Loss Peptides</a></li>
+                        <li><a href="category-injury-repair.html">Injury & Repair</a></li>
+                        <li><a href="category-hgh.html">Human Growth Hormone</a></li>
+                        <li><a href="category-nootropic.html">Nootropic Peptides</a></li>
+                        <li><a href="category-cosmetic.html">Cosmetic Peptides</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> support@wernerscience.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Live Chat Support</li>
+                        <li><i class="fas fa-credit-card"></i> E-Transfer Accepted</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="disclaimer">DISCLAIMER: All of our products are intended for research, laboratory, or analytical use ONLY - they are not meant for human consumption.</p>
+                <p class="copyright">&copy; 2024 Werner Science Canada. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="chat-widget">
+        <button class="chat-btn">
+            <i class="fas fa-comments"></i>
+        </button>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
